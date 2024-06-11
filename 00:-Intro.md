@@ -1,1 +1,0 @@
-![hair](https://github.com/datainkio/dataink.io/assets/4670752/7bc71856-b030-483d-aa33-cf02d68f228c)
