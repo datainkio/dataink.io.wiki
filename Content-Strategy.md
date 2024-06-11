@@ -1,0 +1,1 @@
+Documenting the goals for content, guidance for curation, and information architecture.
